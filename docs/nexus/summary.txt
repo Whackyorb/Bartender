@@ -1,0 +1,1 @@
+Press Ctrl+B to pause Fallout 4, drag HUD elements into place and scroll to resize them. Preview hidden elements and snap them into alignment.

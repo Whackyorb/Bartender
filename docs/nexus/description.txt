@@ -1,0 +1,33 @@
+Want to move the subtitles away from the compass? Bartender lets you arrange the HUD while you play.
+
+Press [b]Ctrl+B[/b] to pause the game and open the editor. Drag an element to move it and scroll to change its size. The corner brackets show what you’re moving. Centre lines and alignment guides help you line things up. Press [b]Esc[/b] to get back to playing.
+
+[b]Where’s the rest of the HUD?[/b]
+
+Press [b]H[/b] or click [b]HUD Elements[/b]. Anything you can already see is marked [b]YES[/b]. Turn it off to make room, or turn on a hidden element to see an example. You can line up a quest title and its objectives, fit the loot window around your other controls or move the red radiation warning without taking any rads.
+
+Click a row or use the arrow keys. Up and down select a row, left chooses NO and right chooses YES. Scroll the list with the wheel or the chevrons. You can drag the bar and list out of the way too.
+
+Close the editor to restore anything you hid and remove the examples. Bartender remembers your positions and sizes across saves.
+
+[b]What can I move?[/b]
+
+Health, radiation, location, action points, ammo, grenades, flashlight, status effects, compass, critical meter, subtitles, stealth, enemy health, reticle, loot window, interaction prompt, experience, quest updates, messages and dialogue choices.
+
+Moving the reticle only moves the graphic. Your aim stays in the original position.
+
+[b]Dialogue[/b]
+
+Move the dialogue choices during a conversation or turn on Dialogue in the preview list. Bartender shows the stock wheel by default. With [url=https://www.nexusmods.com/fallout4/mods/113245]Fallout 3 Dialogue[/url] enabled, you’ll see the reply list instead. The two mods work independently.
+
+[b]Reset and backup[/b]
+
+Right-click an element to reset it. Press [b]R[/b] and choose Yes to reset the whole HUD. Right-click HUD Elements to put the bar back in the upper right.
+
+Your layout lives in Data/F4SE/Plugins/Bartender.ini. In Mod Organizer 2, check Overwrite or the output mod you configured.
+
+[b]Installation and compatibility[/b]
+
+Version 0.1.0 supports Steam Fallout 4 [b]1.11.240[/b] and [url=https://f4se.silverlock.org/]F4SE 0.7.9[/url]. Install Bartender-0.1.0.zip with your mod manager, enable it and launch through F4SE. The download is a single DLL.
+
+The editor uses a keyboard and mouse. Ctrl on its own activates its gameplay binding on release, which may affect controls that need a long press. HUD replacements can change which elements are available to edit.

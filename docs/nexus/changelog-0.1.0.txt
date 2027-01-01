@@ -1,0 +1,5 @@
+First public release.
+
+Move and resize 20 HUD elements with Ctrl+B. Snap edges and centres to alignment guides, preview missing elements, hide live controls temporarily and reset individual elements or the full layout.
+
+Supports the stock dialogue wheel and Fallout 3 Dialogue. Saves positions and sizes across games in Bartender.ini.
